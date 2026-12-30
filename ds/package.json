@@ -1,0 +1,7 @@
+{
+  "name": "@my/ds",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "Button.js",
+  "peerDependencies": { "react": "*", "storybook": "*" }
+}

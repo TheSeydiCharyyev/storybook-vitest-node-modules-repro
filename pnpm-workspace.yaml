@@ -1,0 +1,6 @@
+onlyBuiltDependencies:
+  - esbuild
+
+# The change from storybookjs/storybook#37368. Remove these lines to get plain 11.1.2.
+patchedDependencies:
+  "@storybook/addon-vitest@11.1.2": patches/addon-vitest-37368.patch

@@ -1,0 +1,24 @@
+{
+  "name": "storybook-vitest-node-modules-stories",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run --reporter=verbose",
+    "build-storybook": "storybook build"
+  },
+  "dependencies": {
+    "@my/ds": "file:./ds",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@storybook/addon-vitest": "11.1.2",
+    "@storybook/react-vite": "11.1.2",
+    "@vitest/browser-playwright": "5.0.5",
+    "playwright": "1.58.2",
+    "storybook": "11.1.2",
+    "typescript": "6.0.3",
+    "vite": "7.3.8",
+    "vitest": "5.0.5"
+  }
+}
